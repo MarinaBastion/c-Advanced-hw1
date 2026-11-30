@@ -100,3 +100,4 @@
 /Users/marinayavkina/Documents/projects/hw1-testing-using-dotnet-test/hw1.Tests/obj/Debug/net10.0/hw1.Tests.pdb
 /Users/marinayavkina/Documents/projects/hw1-testing-using-dotnet-test/hw1.Tests/obj/Debug/net10.0/hw1.Tests.genruntimeconfig.cache
 /Users/marinayavkina/Documents/projects/hw1-testing-using-dotnet-test/hw1.Tests/obj/Debug/net10.0/ref/hw1.Tests.dll
+/Users/marinayavkina/Documents/projects/hw1-testing-using-dotnet-test/hw1.Tests/obj/Debug/net10.0/hw1.Tests.sourcelink.json

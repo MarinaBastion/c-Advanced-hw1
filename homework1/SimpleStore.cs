@@ -30,9 +30,9 @@ public class SimpleStore
     }
     void Delete(string key)
     {
-        if (_dictionaryStore.ContainsKey("doc"))
+        if (_dictionaryStore.ContainsKey(key))
         {
-             _dictionaryStore.Remove("doc");
+             _dictionaryStore.Remove(key);
         }
     }
     
